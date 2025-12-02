@@ -1,0 +1,138 @@
+{
+  "clientName": "Thunder Client",
+  "collectionName": "WHO SMART Immunizations - Load Resources",
+  "collectionId": "smart-immunizations-load",
+  "dateExported": "2025-12-02",
+  "version": "1.2",
+  "folders": [],
+  "requests": [
+    {
+      "name": "1. Load Minimal Measles Bundle (Recommended)",
+      "method": "POST",
+      "url": "http://localhost:8080/fhir",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/fhir+json"
+        }
+      ],
+      "body": {
+        "type": "file",
+        "raw": "",
+        "form": [],
+        "files": [],
+        "filePath": "${workspaceFolder}/measles-minimal-bundle.json"
+      }
+    },
+    {
+      "name": "2. Load CodeSystems",
+      "method": "POST",
+      "url": "http://localhost:8080/fhir",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/fhir+json"
+        }
+      ],
+      "body": {
+        "type": "file",
+        "filePath": "${workspaceFolder}/bundles-to-load/01-codesystems.json"
+      }
+    },
+    {
+      "name": "3. Load ValueSets",
+      "method": "POST",
+      "url": "http://localhost:8080/fhir",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/fhir+json"
+        }
+      ],
+      "body": {
+        "type": "file",
+        "filePath": "${workspaceFolder}/bundles-to-load/02-valuesets.json"
+      }
+    },
+    {
+      "name": "4. Load Base Libraries",
+      "method": "POST",
+      "url": "http://localhost:8080/fhir",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/fhir+json"
+        }
+      ],
+      "body": {
+        "type": "file",
+        "filePath": "${workspaceFolder}/bundles-to-load/03-base-libraries.json"
+      }
+    },
+    {
+      "name": "5. Load Measles Libraries",
+      "method": "POST",
+      "url": "http://localhost:8080/fhir",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/fhir+json"
+        }
+      ],
+      "body": {
+        "type": "file",
+        "filePath": "${workspaceFolder}/bundles-to-load/04-measles-libraries.json"
+      }
+    },
+    {
+      "name": "6. Load ActivityDefinitions",
+      "method": "POST",
+      "url": "http://localhost:8080/fhir",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/fhir+json"
+        }
+      ],
+      "body": {
+        "type": "file",
+        "filePath": "${workspaceFolder}/bundles-to-load/06-activitydefinitions.json"
+      }
+    },
+    {
+      "name": "7. Load Measles PlanDefinitions",
+      "method": "POST",
+      "url": "http://localhost:8080/fhir",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/fhir+json"
+        }
+      ],
+      "body": {
+        "type": "file",
+        "filePath": "${workspaceFolder}/bundles-to-load/07-measles-plandefinitions.json"
+      }
+    },
+    {
+      "name": "Verify - Count CodeSystems",
+      "method": "GET",
+      "url": "http://localhost:8080/fhir/CodeSystem?_summary=count"
+    },
+    {
+      "name": "Verify - Count ValueSets",
+      "method": "GET",
+      "url": "http://localhost:8080/fhir/ValueSet?_summary=count"
+    },
+    {
+      "name": "Verify - Count Libraries",
+      "method": "GET",
+      "url": "http://localhost:8080/fhir/Library?_summary=count"
+    },
+    {
+      "name": "Verify - Count PlanDefinitions",
+      "method": "GET",
+      "url": "http://localhost:8080/fhir/PlanDefinition?_summary=count"
+    }
+  ]
+}

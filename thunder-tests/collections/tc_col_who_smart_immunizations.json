@@ -1,0 +1,168 @@
+{
+    "_id": "who-smart-imms-001",
+    "colName": "WHO SMART Immunizations",
+    "created": "2025-12-02T17:44:00.000Z",
+    "sortNum": 10000,
+    "folders": [],
+    "requests": [
+        {
+            "_id": "verify-libraries-001",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Verify - Count Libraries",
+            "url": "/Library?_summary=count",
+            "method": "GET",
+            "sortNum": 10000,
+            "created": "2025-12-02T17:44:00.000Z",
+            "modified": "2025-12-02T19:04:06.589Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "_summary",
+                    "value": "count",
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "verify-plandefs-001",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Verify - Count PlanDefinitions",
+            "url": "/PlanDefinition?_summary=count",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2025-12-02T17:44:00.000Z",
+            "modified": "2025-12-02T19:04:19.289Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "_summary",
+                    "value": "count",
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "load-minimal-001",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Load Minimal Measles Bundle",
+            "url": "",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2025-12-02T17:44:00.000Z",
+            "modified": "2025-12-02T17:44:00.000Z",
+            "headers": [],
+            "body": {
+                "type": "binary",
+                "raw": "",
+                "form": [],
+                "binary": "../measles-minimal-bundle.json"
+            }
+        },
+        {
+            "_id": "load-plandefs-001",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Load Measles PlanDefinitions",
+            "url": "",
+            "method": "POST",
+            "sortNum": 40000,
+            "created": "2025-12-02T19:10:00.000Z",
+            "modified": "2025-12-02T19:10:00.000Z",
+            "headers": [],
+            "body": {
+                "type": "binary",
+                "raw": "",
+                "form": [],
+                "binary": "../bundles-to-load/07-measles-plandefinitions.json"
+            }
+        },
+        {
+            "_id": "load-test-patient-001",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Load Test Patient (10 months old)",
+            "url": "/Patient/test-patient-10months",
+            "method": "PUT",
+            "sortNum": 50000,
+            "created": "2025-12-02T19:15:00.000Z",
+            "modified": "2025-12-02T19:15:00.000Z",
+            "headers": [],
+            "body": {
+                "type": "binary",
+                "raw": "",
+                "form": [],
+                "binary": "../test-patient-10months.json"
+            }
+        },
+        {
+            "_id": "apply-measles-low-001",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Test MCV Schedule - Low Transmission (10mo patient)",
+            "url": "/PlanDefinition/IMMZD18SMeaslesLowTransmission/$apply?subject=Patient/test-patient-10months",
+            "method": "GET",
+            "sortNum": 60000,
+            "created": "2025-12-02T19:15:00.000Z",
+            "modified": "2025-12-02T19:28:45.358Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "subject",
+                    "value": "Patient/test-patient-10months",
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "load-test-patient-002",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Load Test Patient (13 months old - DUE for MCV1)",
+            "url": "/Patient/test-patient-13months",
+            "method": "PUT",
+            "sortNum": 70000,
+            "created": "2025-12-02T19:45:00.000Z",
+            "modified": "2025-12-02T19:45:00.000Z",
+            "headers": [],
+            "body": {
+                "type": "binary",
+                "raw": "",
+                "form": [],
+                "binary": "../test-patient-13months.json"
+            }
+        },
+        {
+            "_id": "apply-measles-low-002",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Test MCV Schedule - Low Transmission (13mo patient - DUE)",
+            "url": "/PlanDefinition/IMMZD18SMeaslesLowTransmission/$apply?subject=Patient/test-patient-13months",
+            "method": "GET",
+            "sortNum": 80000,
+            "created": "2025-12-02T19:45:00.000Z",
+            "modified": "2025-12-02T19:45:00.000Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "subject",
+                    "value": "Patient/test-patient-13months",
+                    "isPath": false
+                }
+            ]
+        }
+    ],
+    "settings": {
+        "headers": [
+            {
+                "name": "Content-Type",
+                "value": "application/fhir+json"
+            }
+        ],
+        "options": {
+            "baseUrl": "http://localhost:8080/fhir"
+        }
+    }
+}

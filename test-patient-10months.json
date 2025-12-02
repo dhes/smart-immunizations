@@ -1,0 +1,21 @@
+{
+  "resourceType": "Patient",
+  "id": "test-patient-10months",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/StructureDefinition/Patient"]
+  },
+  "identifier": [
+    {
+      "system": "http://example.org/fhir/patient-id",
+      "value": "TEST-10M-001"
+    }
+  ],
+  "name": [
+    {
+      "family": "TestChild",
+      "given": ["Measles"]
+    }
+  ],
+  "gender": "female",
+  "birthDate": "2025-02-02"
+}

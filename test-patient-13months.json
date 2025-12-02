@@ -1,0 +1,21 @@
+{
+  "resourceType": "Patient",
+  "id": "test-patient-13months",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/StructureDefinition/Patient"]
+  },
+  "identifier": [
+    {
+      "system": "http://example.org/fhir/patient-id",
+      "value": "TEST-13M-001"
+    }
+  ],
+  "name": [
+    {
+      "family": "TestChild",
+      "given": ["Measles", "Due"]
+    }
+  ],
+  "gender": "male",
+  "birthDate": "2024-11-02"
+}
