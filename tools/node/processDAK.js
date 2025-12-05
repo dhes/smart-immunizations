@@ -880,8 +880,8 @@ if ( options.all || options.elements ) {
 
   for( const vaccine in dak ) {
     if ( vaccine.startsWith('_') ) continue
-    let eleprev = { D2DT: {}, D5DT: {} }
-    let encprev = { D2DT: {}, D5DT: {} }
+    let eleprev = { D2DT: { expressions: {}, parameters: {} }, D5DT: { expressions: {}, parameters: {} } }
+    let encprev = { D2DT: { expressions: {}, parameters: {} }, D5DT: { expressions: {}, parameters: {} } }
 
     if ( options.existing ) {
       eleprev.D2DT = await loadCQL( path.join(INPUTDIR,"cql","IMMZD2DT"+dak[vaccine].short+"Elements.cql") )
@@ -1036,7 +1036,7 @@ if ( options.all || options.logic ) {
       }
       createPlanDef( dectable.file, dectable.did, dectable.name, PDlines[dectable.did] || [], true )
 
-      let oldExamples = loadExamples( path.join(INPUTDIR, "tests", "plandefinition" ), oldNameMap[dectable.did] )
+      let oldExamples = options.existing ? loadExamples( path.join(INPUTDIR, "tests", "plandefinition" ), oldNameMap[dectable.did] ) : []
 
       createLibrary( dectable.file+"Logic", 
         "This library defines decision support logic for the "+dectable.did+" decision table in the Immunization CPG")

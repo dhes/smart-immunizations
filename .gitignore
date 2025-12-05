@@ -69,3 +69,4 @@ tramp
 .swp
 .env
 input/testing/features/karate-1.5.1.jar
+test-patients/

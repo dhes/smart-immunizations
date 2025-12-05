@@ -152,6 +152,151 @@
                     "isPath": false
                 }
             ]
+        },
+        {
+            "_id": "canonical-measles22-1",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Canonical: Measles22.1 (1 day old - NOT DUE)",
+            "url": "/PlanDefinition/IMMZD18SMeaslesLowTransmission/$apply?subject=Patient/Measles22.1",
+            "method": "GET",
+            "sortNum": 100000,
+            "created": "2025-12-03T04:30:00.000Z",
+            "modified": "2025-12-03T04:30:00.000Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "subject",
+                    "value": "Patient/Measles22.1",
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "canonical-measles23-3",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Canonical: Measles23.3 (12mo, no vaccines - DUE for MCV1) ⭐",
+            "url": "/PlanDefinition/IMMZD18SMeaslesLowTransmission/$apply?subject=Patient/Measles23.3",
+            "method": "GET",
+            "sortNum": 110000,
+            "created": "2025-12-03T04:30:00.000Z",
+            "modified": "2025-12-03T04:30:00.000Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "subject",
+                    "value": "Patient/Measles23.3",
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "canonical-measles24-3",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Canonical: Measles24.3 (12mo, recent flu - NOT DUE)",
+            "url": "/PlanDefinition/IMMZD18SMeaslesLowTransmission/$apply?subject=Patient/Measles24.3",
+            "method": "GET",
+            "sortNum": 120000,
+            "created": "2025-12-03T04:30:00.000Z",
+            "modified": "2025-12-03T04:30:00.000Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "subject",
+                    "value": "Patient/Measles24.3",
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "canonical-measles25-2",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Canonical: Measles25.2 (13mo, has MCV1 - NOT DUE for MCV2 yet)",
+            "url": "/PlanDefinition/IMMZD18SMeaslesLowTransmission/$apply?subject=Patient/Measles25.2",
+            "method": "GET",
+            "sortNum": 130000,
+            "created": "2025-12-03T04:30:00.000Z",
+            "modified": "2025-12-03T04:30:00.000Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "subject",
+                    "value": "Patient/Measles25.2",
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "canonical-measles26-3",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Canonical: Measles26.3 (15mo, has MCV1 - DUE for MCV2) ⭐",
+            "url": "/PlanDefinition/IMMZD18SMeaslesLowTransmission/$apply?subject=Patient/Measles26.3",
+            "method": "GET",
+            "sortNum": 140000,
+            "created": "2025-12-03T04:30:00.000Z",
+            "modified": "2025-12-03T04:30:00.000Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "subject",
+                    "value": "Patient/Measles26.3",
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "canonical-measles27-3",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Canonical: Measles27.3 (15mo, MCV1 + recent flu - NOT DUE)",
+            "url": "/PlanDefinition/IMMZD18SMeaslesLowTransmission/$apply?subject=Patient/Measles27.3",
+            "method": "GET",
+            "sortNum": 150000,
+            "created": "2025-12-03T04:30:00.000Z",
+            "modified": "2025-12-03T04:30:00.000Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "subject",
+                    "value": "Patient/Measles27.3",
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "canonical-measles28-1",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Canonical: Measles28.1 (20mo, series complete) ✅",
+            "url": "/PlanDefinition/IMMZD18SMeaslesLowTransmission/$apply?subject=Patient/Measles28.1",
+            "method": "GET",
+            "sortNum": 160000,
+            "created": "2025-12-03T04:30:00.000Z",
+            "modified": "2025-12-03T04:30:00.000Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "subject",
+                    "value": "Patient/Measles28.1",
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "d6cd9cc0-a38f-457c-95ec-f2e120537d45",
+            "colId": "who-smart-imms-001",
+            "containerId": "",
+            "name": "Patient",
+            "url": "/Patient",
+            "method": "GET",
+            "sortNum": 170000,
+            "created": "2025-12-03T01:47:53.123Z",
+            "modified": "2025-12-03T01:47:56.304Z",
+            "headers": []
         }
     ],
     "settings": {
